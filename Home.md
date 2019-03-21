@@ -3,6 +3,9 @@ Unit
 Junit
 Wykorzystanie biblioteki Junit5
 Gradle
+assume
+assert
+exception
 substring
 testy parametryzowane
 testy jednostkowe
